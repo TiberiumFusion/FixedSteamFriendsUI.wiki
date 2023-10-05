@@ -77,7 +77,7 @@ Replace `ZZZ` with the _Wayback Machine date_ number you obtained in Step 5.
 Exit Steam. Wait for all Steam windows to close.
 
 ### Step 10
-Open explorer and browse to the Steam program files. This is the folder containing Steam.exe, and is typically `C:\Program Files (x86)\Steam`.
+Open explorer and browse to the Steam program files. This is the folder containing Steam.exe and is typically `C:\Program Files (x86)\Steam`.
 
 ### Step 11
 Shift + Right click anywhere in the empty space within the folder, then choose _Open command window here_. Alternatively, open the command prompt elsewhere, then `cd` to the Steam install folder.
