@@ -1,4 +1,4 @@
-## The Easy Way
+# The Easy Way
 By far, the biggest part of this project is actually the QuickPatcher application that makes installing & uninstalling the patch as easy as one button click. I recommend this option for most users.
 
 ### Step 1
@@ -15,7 +15,7 @@ Set the path to Steam (typically `C:\Program Files (x86)\Steam`) if it's not alr
 
 And you're done! Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
 
-## The Manual Way
+# The Manual Way
 These are the same steps that the QuickPatcher tool performs.
 
 ### Step 1 - Obtain the patch files
