@@ -1,4 +1,4 @@
-**FixedSteamFriendsUI** is a project which makes Steam friends & chat work again after Valve broke it.
+**FixedSteamFriendsUI** is a project which makes Steam friends & chat work again after Valve broke it on Sept 21 2023.
 
 * For an introduction, continue reading from here.
 * Or, jump to [**How to Install**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/How-to-Install) for the patch installation steps.
