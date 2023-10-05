@@ -7,6 +7,7 @@ Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/r
 ### Step 2
 Extract the zip archive somewhere, then launch the QuickPatcher.
 ![QuickPatcher Demo 1 Narrower](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f6043a7f-d20c-4412-b469-f2e84ce0e845)
+![QuickPatcher Demo 1 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/ecfe0c57-c808-4044-8c58-b39526a0f88f)
 
 
 ### Step 3
