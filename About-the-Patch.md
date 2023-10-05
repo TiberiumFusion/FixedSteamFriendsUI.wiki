@@ -11,7 +11,7 @@ This is just one method of several that is capable of restoring FriendsUI. I sel
 
 ## Qualities
 ### It's VAC safe
-The only file modified by the patch is `friends.js`. That's it. No exes or dlls are modified, which means this patch is VAC safe. I have personally verified this by regularly playing on VAC-secured TF2 servers with the patch active since Sept 27 2023. There is little to no reason for the Steam client to care about `friends.js` in the context of VAC and expend pointless effort trying to monitor it, and all the evidence points to this holding true.
+The only file modified by the patch is `friends.js`. That's it. No exes or dlls are modified, so VAC doesn't throw a fit. I have personally verified this by regularly playing on VAC-secured TF2 servers with the patch active since Sept 26 2023. There is little to no reason for Steam to care about monitoring `friends.js` in the context of VAC, and all the evidence points to this holding true.
 
 ### It's easy to install and remove
 Because only one file is modified, it's easy to remove the patch by simply restoring a backup of an unmodified `friends.js` file.
