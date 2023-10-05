@@ -34,7 +34,7 @@ Rename the `friends.js.first-backup` file to `friends.js`.
 
 The contents of `Steam\clientui` will now look like this:
 
-![Step 3](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/b4ca5cfc-d660-4b3b-92fb-c0c10adec6d0)
+![Step 3](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/014b1fa1-eb08-4386-8ec6-e7c43c0df6d8)
 
 The install is complete. Launch Steam and you are good to go.
 
