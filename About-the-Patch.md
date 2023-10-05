@@ -1,5 +1,7 @@
 **FixedSteamFriendsUI** restores friends & chat by providing a patch you can apply to your Steam client's program files.
 
+***
+
 ## Overview
 The entry point of the patch is a minor modification to `Steam\clientui\friends.js`, which directs FriendsUI to present a different web page instead of `steam-chat.com`.
 
