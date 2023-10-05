@@ -6,4 +6,4 @@
 <br/>
 <br/>◆ [Appendix](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix)
 <br/>  ⬗ [Disable forced Steam updates](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix#how-to-disable-steams-forced-automatic-updates)
-<br/>  ⬗ [Perform forced in-place update](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix#how-to-perform-a-forced-in-place-steam-update)
+<br/>  ⬗ [Perform a forced in-place update](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix#how-to-perform-a-forced-in-place-steam-update)
