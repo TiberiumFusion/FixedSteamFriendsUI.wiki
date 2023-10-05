@@ -7,7 +7,7 @@ FriendsUI is nothing more than a massive chunk of [PWA](https://en.wikipedia.org
 When you start Steam, FriendsUI points itself at `https://steam-chat.com/chat/clientui` and presents the web page at that location. All of the code & assets for modern Steam friends/chat are stored remotely on Valve's servers and served via `steam-chat.com`. There is no core friends/chat code in the Steam client's program files. Every time you launch Steam, it downloads and runs the remote web page scripts from Valve's servers.
 
 ### What happened to it?
-Valve regularly updates the remote javascript at `steam-chat.com` on a weekly basis with untested code. Valve additionally redacts prior functional versions of the remote javascript on a regularly basis. They can and do abuse this power to break modern Steam friends/chat in FriendsUI whenever they want, without installing a Steam client update and without making any changes to the Steam client's program files.
+Valve regularly updates the remote javascript at `steam-chat.com` on a weekly basis, sometimes with untested code. Valve additionally redacts prior functional versions of the remote javascript on a regularly basis. They can and do abuse this power to break modern Steam friends/chat in FriendsUI whenever they want, without installing a Steam client update and without making any changes to the Steam client's program files.
 
 On September 21st, 2023, Valve updated `steam-chat.com` with broken, untested code, causing an exceedingly amateur fatal error that aborts all scripts on the page. As a result, FriendsUI in the Steam client never handshakes with `steam-chat.com`, and it displays the "FRIENDS NETWORK UNREACHABLE" error instead.
 
