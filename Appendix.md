@@ -69,7 +69,9 @@ Replace `ZZZ` with the _Wayback Machine date_ number you obtained in Step 5.
 
 > _**Example:**_
 > <br/>Using `20230531113527` from the previous example, the edited command is:
-> <br/>`steam.exe -forcesteamupdate -forcepackagedownload -overridepackageurl http://web.archive.org/web/20230531113527if_/media.steampowered.com/client -exitsteam`
+> ```
+> steam.exe -forcesteamupdate -forcepackagedownload -overridepackageurl http://web.archive.org/web/20230531113527if_/media.steampowered.com/client -exitsteam
+> ```
 
 ### Step 9
 Exit Steam. Wait for all Steam windows to close.
