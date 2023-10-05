@@ -19,3 +19,5 @@ Unlike Valve's remote PWA code, the patch makes all of the core friends & chat l
 
 ### It lasts until Steam updates
 Once you apply the patch, it will last until the next time the Steam client updates and overwrites the modified `friends.js` file. Given the audience of readers that this patch is for, odds are you should already have blocked your Steam client from automatically updating, so that takes care of that. If not, refer to the [Appendix](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix).
+
+Re-installation of the patch after a Steam client update is just as easy as installing it the first time, especially if you are using the QuickPatcher application.
