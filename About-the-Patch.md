@@ -1,7 +1,7 @@
 **FixedSteamFriendsUI** restores friends & chat by providing a patch you can apply to your Steam client's program files.
 
 ## Overview
-The entry point of the patch is a minor modification to the `Steam\clientui\friends.js`, which directs FriendsUI to present something other than `steam-chat.com`. The new target webpage is a modified snapshot of `steam-chat.com` that is stored locally (included in the patch) and does *not* include Valve's broken amateur code. As a result, FriendsUI is now communicating with a functioning PWA instead of a broken one, and friends & chat in the Steam client are restored to working order.
+The entry point of the patch is a minor modification to `Steam\clientui\friends.js`, which directs FriendsUI to present something other than `steam-chat.com`. The new target webpage is a modified snapshot of `steam-chat.com` that is stored locally (included in the patch) and does *not* include Valve's broken amateur code. As a result, FriendsUI is now communicating with a functioning PWA instead of a broken one, and friends & chat in the Steam client are restored to working order.
 
 There are several possible ways you can patch Steam to fix FriendsUI, but I selected this approach for a variety of reasons.
 
