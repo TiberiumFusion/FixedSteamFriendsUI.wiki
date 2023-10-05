@@ -1,18 +1,16 @@
 ## The Easy Way
-The biggest part of this project is actually the QuickPatcher application which makes installing and uninstalling the patch as easy as one button click. I recommend this option for most users.
+By far, the biggest part of this project is actually the QuickPatcher application that makes installing & uninstalling the patch as easy as one button click. I recommend this option for most users.
 
 ### Step 1
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped QuickPatcher utility for that release.
 
 ### Step 2
 Extract the zip archive somewhere, then launch the QuickPatcher.
-![QuickPatcher Demo 1 Narrower](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f6043a7f-d20c-4412-b469-f2e84ce0e845)
 ![QuickPatcher Demo 1 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/ecfe0c57-c808-4044-8c58-b39526a0f88f)
 
-
 ### Step 3
-Set the path to Steam (typically `C:\Program Files (x86)\Steam`), then click the **Install FriendsUI Patch** button.
-![QuickPatcher Demo 2 Narrower](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/620526d3-64bb-44c1-bca4-45e22478a7b0)
+Set the path to Steam (typically `C:\Program Files (x86)\Steam`) if it's not already autofilled, then click the **Install FriendsUI Patch** button.
+![QuickPatcher Demo 2 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f9133daa-b514-49a6-9f7c-dae2239b1b03)
 
 
 And you're done! Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
@@ -20,8 +18,23 @@ And you're done! Close the QuickPatcher, launch Steam, and get back to chatting 
 ## The Manual Way
 These are the same steps that the QuickPatcher tool performs.
 
-### Step 1
+### Step 1 - Obtain the patch files
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped `PatchPayload_vX.X.X-{guid}` archive for that release. This archive contains all of the patch files that you will be adding to your Steam client.
 
-### Step 2
-Open explorer and browse to Steam.
+### Step 2 - Browse the Steam client's program files
+Open explorer and browse to directory where is installed Steam. This is typically `C:\Program Files (x86)\Steam\`.
+
+If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks it may be holding on its program files.
+
+### Step 3 - Back up the existing `friends.js`
+Open the `clientui` directory. It contains a few files and folders, including `friends.js`. Rename `friends.js` to something different - the recommended name is `friends.js.first-backup`, which is what the QuickPatcher application uses. You can create this backup somewhere else, if you prefer, or skip this step entirely. The patch does not depend on the `friends.js` original file.
+
+### Step 4 - Install the patch files
+Navigate up one folder level in explorer so you are back at the root Steam directory.
+<br/>Now extract the contents of the `PatchPayload*.zip` archive into the root Steam directory. The zip contains a single root element: a folder named `clientui`, which will be merged with Steam's `clientui` folder. If you skipped Step 3, choose yes when prompted to overwrite `friends.js`.
+
+The contents of `Steam\clientui` will now look like this:
+
+![Manual install step 4](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/5157e143-578f-452a-a392-1b1a405f3fa1)
+
+The install is complete. Launch Steam and you are good to go.
