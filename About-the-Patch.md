@@ -5,7 +5,7 @@ The entry point of the patch is a minor modification to `Steam\clientui\friends.
 
 The new target webpage is a modified snapshot of `steam-chat.com` (included in the patch) that is stored locally within Steam's program files. The core of this snapshot is based on a prior, functional version of the friends/chat PWA scripts that Valve has since redacted. The snapshot does *not* include Valve's intern-level code from Sept 21 2023 and is thus fully functional. As a result, FriendsUI is now communicating with a working PWA instead of a broken one, and friends & chat in the Steam client are restored to working order.
 
-There are several possible ways you can patch Steam to fix FriendsUI, but I selected this approach for a variety of reasons.
+This is just one method of several that is capable of restoring FriendsUI. I selected this approach for a variety of reasons.
 
 ## Qualities
 ### It's VAC safe
