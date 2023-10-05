@@ -41,4 +41,4 @@ The install is complete. Launch Steam and you are good to go.
 ## Method 2: If you did not back up `friends.js`
 In this scenario, you will need to obtain the stock, unmodified copy of `friends.js` for the installed version of your Steam client.
 
-The most straightforward way is to perform a forced in-place Steam update. For instructions on how to do this, refer to the [**Appendix**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix) article.
+The most straightforward way is to perform a forced in-place Steam update. For instructions on how to do this, refer to the [**Appendix**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Appendix#how-to-perform-a-forced-in-place-steam-update) article.
