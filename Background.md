@@ -12,4 +12,6 @@ Valve regularly updates the remote javascript at `steam-chat.com` on a weekly ba
 On September 21st, 2023, Valve updated `steam-chat.com` with broken, untested code, causing a hilariously amateur fatal error that aborts all scripts on the page. As a result, FriendsUI in the Steam client never handshakes with `steam-chat.com`, and it displays the "FRIENDS NETWORK UNREACHABLE" error instead.
 
 ### How can we avoid Valve's fatal error?
-There are several avenues for working around the problem. The most straightforward approach, of which this project follows, is to address the problem at the point of intersection between FriendsUI and the remote PWA code it runs. This project applies a minor modification to the Steam client's program files which directs FriendsUI to present something other than `steam-chat.com`. The new target webpage is a modified snapshot of `steam-chat.com` that is stored locally and does *not* include Valve's broken amateur code. As a result, FriendsUI is now communicating with a functioning PWA instead of a broken one, and friends & chat are restored to working order again.
+There are several avenues for working around the problem. The most straightforward approach, of which this project follows, is to address the problem at the point of intersection between FriendsUI and the remote PWA code it runs.
+
+Refer to [About the Patch](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/About-the-Patch) for more information.
