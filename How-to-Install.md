@@ -29,7 +29,7 @@ If Steam is running, close it. Otherwise, you will need to use a utility to forc
 ### Step 3 - Back up the existing `friends.js` (optional)
 Open the `clientui` directory. It contains a few files and folders, including `friends.js`. Rename `friends.js` to something different - the recommended name is `friends.js.first-backup`, which is what the QuickPatcher application uses.
 
-You can create this backup somewhere else, if you prefer, or you can skip this step entirely. The patch does not depend on the `friends.js` original file.
+You can create this backup somewhere else, if you prefer, or you can skip this step entirely. The patch does not depend on the original `friends.js` file.
 
 ### Step 4 - Install the patch files
 Navigate up one folder level in explorer so you are back at the root Steam directory.
