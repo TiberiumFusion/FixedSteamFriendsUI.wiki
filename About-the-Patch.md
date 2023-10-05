@@ -1,4 +1,4 @@
-This project restores friends & chat by providing a patch you can apply to your Steam client's program files.
+This project restores modern Steam friends/chat by providing a patch you can apply to your Steam client's program files.
 
 ***
 
