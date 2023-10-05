@@ -6,13 +6,11 @@ Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/r
 
 ### Step 2
 Extract the zip archive somewhere, then launch the QuickPatcher.
-![QuickPatcher Demo 1](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/96be8215-e860-413d-a5d0-0e8f2602d4c3)
 ![QuickPatcher Demo 1 Narrower](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f6043a7f-d20c-4412-b469-f2e84ce0e845)
 
 
 ### Step 3
 Set the path to Steam (typically `C:\Program Files (x86)\Steam`), then click the **Install FriendsUI Patch** button.
-![QuickPatcher Demo 2](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/a51c16d2-9e55-41ec-a5c8-9ed9a572cb4f)
 ![QuickPatcher Demo 2 Narrower](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/620526d3-64bb-44c1-bca4-45e22478a7b0)
 
 
