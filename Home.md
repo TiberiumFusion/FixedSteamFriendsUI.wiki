@@ -14,7 +14,7 @@ If you answered yes to any of those, then you probably see this when you launch 
 
 ![FriendsUI displaying the "FRIENDS NETWORK UNREACHABLE" error](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/68b1b217-224e-4aa2-8110-01485a1c5124)
 
-This is Valve's handiwork. On September 21, 2023, Valve broke modern Steam friends/chat worldwide by updating it with exceedingly amateur untested code that causes a fatal error.
+This is Valve's handiwork. On September 21, 2023, Valve broke modern Steam friends/chat worldwide by updating it with hilariously sloppy untested code that causes a fatal error.
 
 The error can be fixed in about 30 seconds by any Valve employee with at least 1 functioning finger and a keyboard, or in about 5 seconds by a normal human being. However, this is a very difficult and high bar to clear, since following Sept 21 2023 Valve has expended precisely zero effort to correct their error.
 
