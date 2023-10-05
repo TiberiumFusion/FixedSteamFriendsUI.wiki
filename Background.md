@@ -31,4 +31,4 @@ Steam clients that implement the entire library in ~~pure CEF~~ pure shit are no
 3. Javascript is a weak language and fails to bugcheck invalid access attempts to undefined members.
 4. Javascript is a weak language and considers `null` equivalent to `false`.
 
-Valve's Sept 21 2023 fuckup relies on abusing all of the preceding to make their broken code functionally equivalent to a nop.
+Valve relies on abusing all of the preceding to make their broken code functionally equivalent to a nop, but only under the PWA environment provided by the pure shit Steam clients. The PWA environment provided by FriendsUI is less inherently flawed, and Valve's idiot code appropriately causes a fatal error under those conditions.
