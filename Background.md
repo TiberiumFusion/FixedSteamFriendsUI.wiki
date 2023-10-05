@@ -1,3 +1,7 @@
+A brief overview of the circumstances that required the development of this patch.
+
+***
+
 ## On Steam's friends & chat
 
 ### How is modern Steam friends/chat implemented?
