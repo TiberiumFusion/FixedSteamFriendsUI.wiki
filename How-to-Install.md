@@ -1,5 +1,5 @@
 # The Easy Way
-By far, the biggest part of this project is actually the QuickPatcher application that makes installing & uninstalling the patch as easy as one button click. I recommend this option for most users.
+The most substantive part of this project by far is actually the QuickPatcher application, which makes installing & uninstalling the patch as easy as clicking one button. I recommend this option for most users.
 
 ### Step 1
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped QuickPatcher utility for that release.
@@ -38,3 +38,11 @@ The contents of `Steam\clientui` will now look like this:
 ![Manual install step 4](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/5157e143-578f-452a-a392-1b1a405f3fa1)
 
 The install is complete. Launch Steam and you are good to go.
+
+
+***
+
+
+## Uninstalling the patch
+
+Refer to the [**How to Uninstall**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/How-to-Uninstall) article.
