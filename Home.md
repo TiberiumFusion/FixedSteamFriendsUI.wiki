@@ -20,3 +20,7 @@ The error can be fixed in about 30 seconds by any Valve employee with at least 1
 
 ## A Workaround
 **FixedSteamFriendsUI** provides a patch for your Steam client which works around the issue. Once the patch is installed, you will be able to chat with your friends again like normal. The patch is semi-permanent, VAC-safe, and modifies only a single file where Steam is installed.
+
+To learn more about the circumstances and how the patch works, refer to the [**Background**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/Background) and [**About the Patch**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/About-the-Patch) articles.
+
+For installation instructions, refer to the [**How to Install**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/wiki/How-to-Install) article.
