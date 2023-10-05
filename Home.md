@@ -16,7 +16,7 @@ If you answered yes to any of those, then you probably see this when you launch 
 
 This is Valve's handiwork. On September 21, 2023, Valve broke modern Steam friends/chat worldwide by updating it with hilariously sloppy untested code that causes a fatal error.
 
-The error can be fixed in about 30 seconds by any Valve employee with at least 1 functioning finger and a keyboard, or in about 5 seconds by a normal human being. However, this is a very difficult and high bar to clear, since following Sept 21 2023 Valve has expended precisely zero effort to correct their error.
+The error can be fixed in about 30 seconds by any Valve employee with at least 1 functioning finger and a keyboard, or in about 5 seconds by a normal human being. However, evidently this is a very difficult and high bar to clear, since following Sept 21 2023 Valve has expended precisely zero effort to correct their error.
 
 ## A Workaround
 **FixedSteamFriendsUI** provides a patch for your Steam client which works around the issue. Once the patch is installed, you will be able to chat with your friends again like normal. The patch is semi-permanent, VAC-safe, and modifies only a single file where Steam is installed.
