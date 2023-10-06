@@ -34,7 +34,7 @@ The contents of `Steam\clientui` will now look like this:
 
 ![Step 3](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/014b1fa1-eb08-4386-8ec6-e7c43c0df6d8)
 
-The install is complete. Launch Steam and you are good to go.
+The uninstall is complete. Steam will now try to run the friends/chat PWA at `steam-chat.com` instead.
 
 ## Method 2: If you did not back up `friends.js`
 In this scenario, you will need to obtain the stock, unmodified copy of `friends.js` for the installed version of your Steam client.
