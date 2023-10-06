@@ -20,7 +20,7 @@ Set the path to Steam if needed (it will be autofilled), then click the **Instal
 And you're done. Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
 
 # The Manual Way
-These are the same steps that the QuickPatcher tool performs.
+This is the same procedure that the QuickPatcher application performs.
 
 ### Step 1 - Obtain the patch files
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped `PatchPayload_vX.X.X-{guid}` archive for that release. This archive contains all of the patch files that you will be adding to your Steam client.
