@@ -26,7 +26,7 @@ This is the same procedure that the QuickPatcher application performs.
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped `PatchPayload_vX.X.X-{guid}` archive for that release. This archive contains all of the patch files that you will be adding to your Steam client.
 
 ### Step 2 - Browse the Steam client's program files
-Open explorer and browse to directory where is installed Steam. This is typically `C:\Program Files (x86)\Steam\`.
+Open explorer and browse to directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
 
 If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks it may be holding on its program files.
 
