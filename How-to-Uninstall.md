@@ -14,8 +14,6 @@ Set the path to Steam if needed (it will be autofilled), then click the **Restor
 And you're done. You can now close the QuickPatcher and launch Steam.
 
 # The Manual Way
-These are the same steps that the QuickPatcher tool performs.
-
 ## Method 1: If you created the `friends.js.first-backup` file
 If you used the QuickPatcher to install the patch, or you followed Step 3 in the manual install instructions and manually created `friends.js.first-backup`, you can perform the same uninstall process that the QuickPatcher does.
 
