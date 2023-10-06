@@ -26,7 +26,7 @@ This problem is only applicable to vgui-capable Steam clients.
 ### What about non-vgui-capable Steam clients?
 Steam clients that implement the entire library in ~~pure CEF~~ pure shit are not affected by Valve's Sept 21 2023 fuckup. This is due to a combination of the following factors.
 
-1. FriendsUI does not exist in pure shit Steam clients. These clients present `steam-chat.com` through a different PWA mechanism.
+1. FriendsUI is not used in the pure shit Steam clients. These clients present `steam-chat.com` through a different PWA mechanism.
 2. The different PWA mechanism injects a different interface into the page scripts versus what FriendsUI injects.
 3. Javascript is a weak language and fails to bugcheck invalid access attempts to undefined members.
 4. Javascript is a weak language and considers `null` equivalent to `false`.
