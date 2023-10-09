@@ -23,7 +23,7 @@ And you're done. Close the QuickPatcher, launch Steam, and get back to chatting 
 This is the same procedure that the QuickPatcher application performs.
 
 ### Step 1 - Obtain the patch files
-Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped `PatchPayload_vX.X.X-{guid}` archive for that release. This archive contains all of the patch files that you will be adding to your Steam client.
+Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the latest) and download the zipped `PatchPayload_vX.X.X-guid` archive for that release. This archive contains all of the patch files that you will be adding to your Steam client.
 
 ### Step 2 - Browse the Steam client's program files
 Open explorer and browse to directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
