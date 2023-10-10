@@ -37,7 +37,7 @@ To re-enable Steam's forced auto-update on launch, simply delete or hide the `st
 ***
 
 # How to perform a forced in-place Steam update
-If you ever need to reset the Steam client's program files to a clean state, you must perform a forced in-place update. Valve likes taking away your freedoms, and this is the only way to install a specific version of the Steam client of your choice. Do **not** use the Steam installer; it only installs bleeding-edge, which is incompatible with the **FixedSteamFriendsUI** patch.
+If you ever need to reset the Steam client's program files to a clean state, you must perform a forced in-place update. This is the only way to install a specific version of the Steam client of your choice. Do **not** use the Steam installer; Valve likes taking away your freedoms and their Steam installer *only* installs the absolute latest Steam client, which is incompatible with the **FixedSteamFriendsUI** patch.
 
 ### Step 1
 Launch Steam and open the Steam library. In the menu bar, click on Help -> About Steam.
