@@ -35,9 +35,22 @@ Open the `clientui` directory. It contains a few files and folders, including `f
 
 You can create this backup somewhere else, if you prefer, or you can skip this step entirely. The patch does not depend on the original `friends.js` file.
 
-### Step 4 - Install the patch files
-Navigate up one folder level in explorer so you are back at the root Steam directory.
-<br/>Now extract the contents of the `PatchPayload*.zip` archive into the root Steam directory. The zip contains a single root element: a folder named `clientui`, which will be merged with Steam's `clientui` folder. If you skipped Step 3, choose yes when prompted to overwrite `friends.js`.
+**Note on updating:** If you are trying to manually **update** the version of the installed patch, **skip this step!** There is no reason to back-up a modified `friends.js` file. You already should have `friends.js.first-backup` from when you installed the earlier version of the patch.
+
+### Step 4 - Delete old patch files (only if updating)
+This is only if you are updating from an old version of the patch to a newer version of the patch.
+
+Delete the existing `steam-chat.com-snapshot-mod-{guid}` patch payload folder. This will remove old patch version's files.
+
+### Step 5 - Install the patch files
+Extract the contents of the `PatchPayload*.zip` archive you downloaded to a temporary folder.
+
+Browse to the extracted patch files in the explorer, then open the `clientui` folder.
+It contains two items:
+- A `friends.js` file
+- A `steam-chat.com-snapshot-mod-{guid}` payload folder
+
+Copy these two items into Steam's `clientui` directory. If you skipped Step 3, choose yes when prompted to overwrite `friends.js`.
 
 The contents of `Steam\clientui` will now look like this:
 
