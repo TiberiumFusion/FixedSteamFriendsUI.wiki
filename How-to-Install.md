@@ -14,6 +14,8 @@ Extract the zip archive somewhere, then launch the QuickPatcher.
 ### Step 3
 Set the path to Steam if needed (it will be autofilled), then click the **Install FriendsUI Patch** button.
 
+If you currently have a previous version of the patch installed, it will be updated by the QuickPatcher.
+
 ![QuickPatcher Demo 2 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f9133daa-b514-49a6-9f7c-dae2239b1b03)
 
 
