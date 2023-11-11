@@ -20,7 +20,7 @@ If you used the QuickPatcher to install the patch, or you followed Step 3 in the
 ### Step 1 - Browse the Steam client's program files
 Open explorer and browse to directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
 
-If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks it may be holding on its program files.
+If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks Steam may be holding on its program files.
 
 ### Step 2 - Delete the patch files
 Open the `clientui` directory. Delete the following items:
