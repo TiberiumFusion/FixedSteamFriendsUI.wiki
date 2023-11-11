@@ -30,7 +30,7 @@ Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/r
 ### Step 2 - Browse the Steam client's program files
 Open explorer and browse to directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
 
-If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks it may be holding on its program files.
+If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks Steam may be holding on its program files.
 
 ### Step 3 - Back up the existing `friends.js` (optional)
 Open the `clientui` directory. It contains a few files and folders, including `friends.js`. Rename `friends.js` to something different - the recommended name is `friends.js.first-backup`, which is what the QuickPatcher application uses.
@@ -42,7 +42,7 @@ You can create this backup somewhere else, if you prefer, or you can skip this s
 ### Step 4 - Delete old patch files (only if updating)
 This is only if you are updating from an old version of the patch to a newer version of the patch.
 
-Delete the existing `steam-chat.com-snapshot-mod-{guid}` patch payload folder. This will remove old patch version's files.
+Delete the existing `steam-chat.com-snapshot-mod-{guid}` patch payload folder. This will remove the old patch version's files.
 
 ### Step 5 - Install the patch files
 Extract the contents of the `PatchPayload*.zip` archive you downloaded to a temporary folder.
