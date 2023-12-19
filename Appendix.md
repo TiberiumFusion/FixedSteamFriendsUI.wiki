@@ -3,7 +3,7 @@ Various knowledge that is relevant to using the **FixedSteamFriendsUI** patch.
 ***
 
 # How to disable Steam's forced automatic updates
-By default, the Steam client automatically and forcibly installs the latest version every time you launch it. You can disable this enslaving behavior and return control to you, the user, by creating a special configuration file.
+By default, the Steam client automatically and forcibly installs the latest version every time you launch it. You can disable this enslaving behavior and retake control of your computer by creating a special configuration file that disables the updater.
 
 ### Step 1
 Open a text editor, like notepad, **with administrator privileges**.
