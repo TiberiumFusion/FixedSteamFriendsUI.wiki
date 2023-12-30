@@ -25,7 +25,7 @@ In Q3 2023, Valve committed to abandoning all VGUI-capable versions of their Ste
 
 On September 21st 2023, Valve introduced the first version of steam-chat.com which fails to work correctly under VGUI-capable Steam clients. There are zero options in the Steam client to decline this update and use a prior, functional version instead.
 
-The end result is the broken Friends List you see in your Steam client.
+The end result is the broken Friends List you see when Steam runs.
 
 
 ## A Workaround
