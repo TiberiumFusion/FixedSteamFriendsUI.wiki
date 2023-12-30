@@ -4,12 +4,12 @@ If the `friends.js.first-backup` file exists, the QuickPatcher application will 
 ### Step 1
 Launch the QuickPatcher.
 
-![Step 1 Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/20fadedf-b029-40d0-9826-4062523f416c)
+![Uninstall Step 1](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/42cf873b-8cad-4ad4-9b66-537b537f5f0f)
 
 ### Step 2
-Set the path to Steam if needed (it will be autofilled), then click the **Restore Backup & Uninstall FriendsUI Patch** button.
+Set the path to your Steam install if needed (it will be autofilled), then click the **Restore Backup & Uninstall FriendsUI Patch** button.
 
-![Step 2 Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/a945933a-599d-4f74-a778-6c245b8169ba)
+![Uninstall Step 2](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/9f7cbc0e-eb7e-49e1-8962-978ea393841a)
 
 And you're done. You can now close the QuickPatcher and launch Steam.
 
