@@ -9,17 +9,18 @@ The QuickPatcher application includes the patch files. You do not need to downlo
 ### Step 2
 Extract the zip archive somewhere, then launch the QuickPatcher.
 
-![QuickPatcher Demo 1 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/ecfe0c57-c808-4044-8c58-b39526a0f88f)
+![Install Step 1](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/bc42da32-0b47-4599-b536-49c8e8eefb8a)
 
 ### Step 3
-Set the path to Steam if needed (it will be autofilled), then click the **Install FriendsUI Patch** button.
+Set the path to Steam if needed (it will be autofilled), choose a version of the patch to install, and click the **Install FriendsUI Patch** button.
 
 If you currently have a previous version of the patch installed, it will be updated by the QuickPatcher.
 
-![QuickPatcher Demo 2 Narrower Edit](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/f9133daa-b514-49a6-9f7c-dae2239b1b03)
-
+![Install Step 2](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/64d00411-39a9-4c38-a621-865fdc8e5b6e)
 
 And you're done. Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
+
+If your Friends List is still broken, relaunch the QuickPatcher and try installing a different version of the patch. Not all versions of the Steam client are equal. Older versions of the Steam client may require older versions of the patch.
 
 # The Manual Way
 This is the same procedure that the QuickPatcher application performs. If you are unable to use the QuickPatcher (e.g. you have Steam installed on Linux), you will have to follow these steps.
