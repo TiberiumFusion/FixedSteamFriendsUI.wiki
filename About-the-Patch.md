@@ -5,7 +5,7 @@ This project restores modern Steam friends/chat by providing a patch you can app
 ## Overview
 The entry point of the patch is a minor modification to `Steam\clientui\friends.js`, which directs FriendsUI to present a different web page instead of `steam-chat.com`.
 
-The new target webpage is a modified snapshot of `steam-chat.com` (included in the patch) that is stored locally within Steam's program files. The snapshot does *not* include Valve's broken code and is fully functional. Further modifications are also present to facilitate running the snapshot excised from its origin. As a result, FriendsUI is now communicating with a working webpage instead of a broken one, and friends & chat in the Steam client are restored to working order.
+The new target webpage is a modified snapshot of `steam-chat.com` (included in the patch) that is stored locally within Steam's program files. The snapshot removes/fixes Valve's broken code and is thus fully functional. Further modifications are also present to facilitate running the snapshot excised from its origin. As a result, FriendsUI is now communicating with a working webpage instead of a broken one, and friends & chat in the Steam client are restored to working order.
 
 This is just one method of several that is capable of restoring FriendsUI. I selected this approach for a variety of reasons.
 
