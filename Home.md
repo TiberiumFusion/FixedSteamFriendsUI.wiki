@@ -13,11 +13,20 @@
 
 If you answered yes to any of those, then you probably see this when you launch Steam:
 
-![FriendsUI displaying the "FRIENDS NETWORK UNREACHABLE" error](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/68b1b217-224e-4aa2-8110-01485a1c5124)
+<img align="left" src="https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/68b1b217-224e-4aa2-8110-01485a1c5124">
 
-This is Valve's handiwork. On September 21, 2023, Valve broke modern Steam friends/chat worldwide by updating it with hilariously sloppy untested code that causes a fatal error.
+This is Valve's handiwork.
 
-The error can be fixed in about 30 seconds by any Valve employee with at least 1 functioning finger and a keyboard, or in about 5 seconds by a normal human being. However, evidently this is a very difficult and high bar to clear, since following Sept 21 2023 Valve has expended precisely zero effort to correct their error.
+The friends & chat feature in the Steam client is implemented via a nasty PWA that hosts the webpage at https://steam-chat.com/chat/clientui/. Every time you launch the Steam client, it downloads and runs this webpage in the Friends List window.
+
+The entire steam-chat.com website is regularly updated and changed by Valve on a weekly basis. Valve has the power the break your Steam client's Friends List at any time, by adding broken or incompatible code to steam-chat.com.
+
+In Q3 2023, Valve committed to abandoning all VGUI-capable versions of their Steam client, less than 2 months after the latest VGUI client release. Valve no longer tests steam-chat.com to ensure it works correctly in VGUI-capable Steam clients.
+
+On September 21st 2023, Valve introduced the first version of steam-chat.com which fails to work correctly under VGUI-capable Steam clients. Since then, Valve has continued to update steam-chat.com with more incompatible, amateur, and broken code.
+
+The end result is the broken Friends List you see in your Steam client.
+
 
 ## A Workaround
 **FixedSteamFriendsUI** provides a patch for your Steam client which works around the issue. Once the patch is installed, you will be able to chat with your friends again like normal. The patch is semi-permanent, VAC-safe, and modifies only a single file where Steam is installed.
