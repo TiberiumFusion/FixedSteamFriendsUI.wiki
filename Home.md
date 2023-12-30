@@ -19,11 +19,11 @@ This is Valve's handiwork.
 
 The friends & chat feature in the Steam client is implemented via a nasty PWA that hosts the webpage at https://steam-chat.com/chat/clientui/. Every time you launch the Steam client, it downloads and runs this webpage in the Friends List window.
 
-The entire steam-chat.com website is regularly updated and changed by Valve on a weekly basis. Valve has the power the break your Steam client's Friends List at any time, by adding broken or incompatible code to steam-chat.com.
+The entire steam-chat.com website is regularly updated and changed by Valve on a weekly basis. Valve has the power the disable/change/break your Steam client's Friends List at any time, by changing the code at steam-chat.com.
 
 In Q3 2023, Valve committed to abandoning all VGUI-capable versions of their Steam client, less than 2 months after the latest VGUI client release. Valve no longer tests steam-chat.com to ensure it works correctly in VGUI-capable Steam clients.
 
-On September 21st 2023, Valve introduced the first version of steam-chat.com which fails to work correctly under VGUI-capable Steam clients. Since then, Valve has continued to update steam-chat.com with more incompatible, amateur, and broken code.
+On September 21st 2023, Valve introduced the first version of steam-chat.com which fails to work correctly under VGUI-capable Steam clients. There are zero options in the Steam client to decline this update and use a prior, functional version instead.
 
 The end result is the broken Friends List you see in your Steam client.
 
