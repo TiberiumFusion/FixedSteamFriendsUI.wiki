@@ -7,7 +7,7 @@ Launch the QuickPatcher.
 ![Uninstall Step 1](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/42cf873b-8cad-4ad4-9b66-537b537f5f0f)
 
 ### Step 2
-Set the path to your Steam install if needed (it will be autofilled), then click the **Restore Backup & Uninstall FriendsUI Patch** button.
+Set the path to Steam if needed (it will be autofilled), then click the **Restore Backup & Uninstall FriendsUI Patch** button.
 
 ![Uninstall Step 2](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/9f7cbc0e-eb7e-49e1-8962-978ea393841a)
 
