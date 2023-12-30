@@ -11,7 +11,7 @@
 * Do you use the June or July 2023 client with the `-vgui` switch?
 * Do you use the August 2023 client with `steam://restartinuimode/vgui`?
 
-If you answered yes to any of those, then you probably see this when you launch Steam:
+If you answered yes to any of those, then you probably see this broken Friends List when you launch Steam:
 
 <img align="left" src="https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/68b1b217-224e-4aa2-8110-01485a1c5124">
 
