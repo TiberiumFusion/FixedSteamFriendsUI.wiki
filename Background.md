@@ -20,10 +20,10 @@ For years, Valve tested `steam-chat.com` to ensure it worked correctly in Friend
 ### When did this change?
 In June 2023, Valve introduced their replacement to FriendsUI: the new ~pure CEF~ pure shit version of the Steam client. This Steam client shoehorns every single window into a single monstrous abomination of a webpage. FriendsUI is gone. The Friends List window still downloads and runs `steam-chat.com`, but is no longer its own entity. It is now just a piece of the miserable everything-webpage.
 
-This change was part of Valve's larger effort to replace their then-current services with cheaper, inferior replacements.
+This change was part of Valve's larger effort to replace some of their then-current services with cheaper, inferior replacements.
 
 ### What happened to FriendsUI?
-In Q3 2023, Valve committed to abandoning their vgui-capable Steam clients & the services used by those clients, including FriendsUI.
+In Q3 2023, Valve committed to abandoning their vgui-capable Steam clients and the services relied upon by those clients, including FriendsUI.
 
 The commitment included the end of properly testing `steam-chat.com` to ensure it worked correctly in FriendsUI - and also a reduction in testing against the new pure shit Steam clients as well. Valve can print $10,000,000 a day on the Steam store, but they cannot be fucked anymore to spend 1 manhour a week testing their website code.
 
