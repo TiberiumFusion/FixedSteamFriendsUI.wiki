@@ -21,7 +21,7 @@ The friends & chat feature in the Steam client is implemented via a nasty PWA th
 
 The entire steam-chat.com website is regularly updated and changed by Valve on a weekly basis. Valve has the power the disable/change/break your Steam client's Friends List at any time, by changing the code at steam-chat.com.
 
-In Q3 2023, Valve abandoned all VGUI-capable versions of their Steam client, less than 2 months after the latest VGUI client release. Valve no longer tests steam-chat.com to ensure it works correctly in VGUI-capable Steam clients.
+In Q3 2023, Valve abandoned all vgui-capable versions of their Steam client, less than 2 months after the latest vgui client release. Valve no longer tests steam-chat.com to ensure it works correctly in vgui-capable Steam clients.
 
 On September 21st 2023, Valve introduced the first version of steam-chat.com which fails to work correctly under VGUI-capable Steam clients. There are zero options in the Steam client to decline this update and use a prior, functional version instead.
 
