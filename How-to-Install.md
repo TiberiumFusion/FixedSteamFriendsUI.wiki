@@ -18,7 +18,8 @@ If you currently have a previous version of the patch installed, it will be upda
 
 ![Install Step 2](https://github.com/TiberiumFusion/FixedSteamFriendsUI/assets/6332277/64d00411-39a9-4c38-a621-865fdc8e5b6e)
 
-And you're done. Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
+### Done
+Close the QuickPatcher, launch Steam, and get back to chatting with your friends.
 
 ### Problems?
 
