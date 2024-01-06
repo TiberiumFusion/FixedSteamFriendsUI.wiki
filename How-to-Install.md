@@ -51,7 +51,7 @@ Delete the existing `steam-chat.com-snapshot-mod-{guid}` patch payload folder. T
 ### Step 5 - Install the patch files
 Extract the contents of the `PatchPayload*.zip` archive you downloaded to a temporary folder.
 
-Browse to the extracted patch files in the explorer, then open the `clientui` folder.
+Browse to the extracted patch files in explorer, then open the `clientui` folder.
 It contains two items:
 - A `friends.js` file
 - A `steam-chat.com-snapshot-mod-{guid}` payload folder
