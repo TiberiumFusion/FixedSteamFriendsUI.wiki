@@ -23,7 +23,7 @@ Close the QuickPatcher, launch Steam, and get back to chatting with your friends
 
 ### Problems?
 
-If your Friends List is still broken, relaunch the QuickPatcher and try installing a different version of the patch. Not all versions of the Steam client are equal. Older versions of the Steam client may require older versions of the patch.
+If your Friends List is still broken, relaunch the QuickPatcher and try installing a different version of the patch. Not all versions of the Steam client are equal. Older versions of the Steam client may require older versions of the patch, and newer Steam clients may require newer versions.
 
 # The Manual Way
 This is the same procedure that the QuickPatcher application performs. If you are unable to use the QuickPatcher (e.g. you have Steam installed on Linux), you will have to follow these steps.
