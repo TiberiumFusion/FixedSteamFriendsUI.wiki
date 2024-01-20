@@ -1,5 +1,5 @@
 # The Easy Way
-One of the most significant parts of this project is actually the QuickPatcher application, which makes installing & uninstalling the patch as easy as clicking one button. I recommend this option for most users.
+One of the most substantive parts of this project is actually the QuickPatcher application, which makes installing & uninstalling the patch as easy as clicking one button. I recommend this option for most users.
 
 ### Step 1
 Go to the [**Releases**](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases) page. Select a release (such as the [latest](https://github.com/TiberiumFusion/FixedSteamFriendsUI/releases/latest)) and download the `QuickPatcher_Patch_vX.X.X.zip` archive.
