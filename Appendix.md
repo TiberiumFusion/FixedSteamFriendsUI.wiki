@@ -55,7 +55,7 @@ Find the table entry whose _Manifest version_ cell corresponds to the number you
 Refer to the numbers in the _Wayback Machine date_ column for that table entry. Three numbers are listed, one for each platform that Steam supports. Take note of the number for your platform.
 
 > _**Example:**_
-> <br/>About -> Steam says `Steam package versions: 1685488080`. Look for `1685488080` in the Downgrade Table. The _Wayback Machine date_ number for `1685488080` on Windows is `20230531113527` (May 31 2023 client release). Use this number in the following steps.
+> <br/>Help -> About Steam says `Steam package versions: 1685488080`. Look for `1685488080` in the Downgrade Table. The _Wayback Machine date_ number for `1685488080` on Windows is `20230531113527` (May 31 2023 client release). Use this number in the following steps.
 
 ### Step 6
 Open a text editor, like notepad.
