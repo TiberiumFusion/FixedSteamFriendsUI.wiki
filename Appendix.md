@@ -80,10 +80,14 @@ Replace `ZZZ` with the _Wayback Machine date_ number you obtained in Step 5.
 Exit Steam. Wait for all Steam windows to close.
 
 ### Step 10
-Open explorer and browse to the Steam program files. This is the folder containing Steam.exe and is typically `C:\Program Files (x86)\Steam`.
+Open a command prompt right with administrator privileges.
+
+To do this, open the start menu, search for `cmd.exe`, then right-click it and choose "Run as administrator".
 
 ### Step 11
-Shift + Right click anywhere in the empty space within the folder, then choose _Open command window here_. Alternatively, open the command prompt elsewhere, then `cd` to the Steam install folder.
+`cd` to the Steam install directory.
+
+Steam is typically installed at `C:\Program Files (x86)\Steam`, so use this command: `cd "C:\Program Files (x86)\Steam"`. Copy it to the clipboard, then right click anywhere in the command prompt, choose _Paste_, and press Enter.
 
 ### Step 12
 Switch to the text editor. Select the entire command you created in Step 8 and copy it to the clipboard.
