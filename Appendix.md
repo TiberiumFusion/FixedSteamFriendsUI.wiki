@@ -85,7 +85,7 @@ Open a command prompt right with administrator privileges.
 To do this, open the start menu, search for `cmd.exe`, then right-click it and choose "Run as administrator".
 
 ### Step 11
-`cd` to the Steam install directory.
+In the command prompt, `cd` to the Steam install directory.
 
 Steam is typically installed at `C:\Program Files (x86)\Steam`, so use this command: `cd "C:\Program Files (x86)\Steam"`. Copy it to the clipboard, then right click anywhere in the command prompt, choose _Paste_, and press Enter.
 
