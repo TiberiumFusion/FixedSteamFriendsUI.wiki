@@ -87,7 +87,11 @@ To do this, open the start menu, search for `cmd.exe`, then right-click it and c
 ### Step 11
 In the command prompt, `cd` to the Steam install directory.
 
-Steam is typically installed at `C:\Program Files (x86)\Steam`, so use this command: `cd "C:\Program Files (x86)\Steam"`. Copy it to the clipboard, then right click anywhere in the command prompt, choose _Paste_, and press Enter.
+Steam is typically installed at `C:\Program Files (x86)\Steam`, so use this command:
+
+> `cd "C:\Program Files (x86)\Steam"`
+
+Copy it to the clipboard, then right click anywhere in the command prompt, choose _Paste_, and press Enter.
 
 ### Step 12
 Switch to the text editor. Select the entire command you created in Step 8 and copy it to the clipboard.
