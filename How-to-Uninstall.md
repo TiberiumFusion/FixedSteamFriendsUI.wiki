@@ -18,7 +18,7 @@ And you're done. You can now close the QuickPatcher and launch Steam.
 If you used the QuickPatcher to install the patch, or you followed Step 3 in the manual install instructions and manually created `friends.js.first-backup`, you can perform the same uninstall procedure that the QuickPatcher does.
 
 ### Step 1 - Browse the Steam client's program files
-Open explorer and browse to directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
+Open explorer and browse to the directory where Steam is installed. This is typically `C:\Program Files (x86)\Steam\`.
 
 If Steam is running, close it. Otherwise, you will need to use a utility to forcibly release the locks Steam may be holding on its program files.
 
