@@ -32,7 +32,7 @@ Under General > Attributes, check _Read-only_. Then click OK.
 You are done.
 
 ### Removal
-To re-enable Steam's forced auto-update on launch, simply delete or hide the `steam.cfg` file.
+To re-enable Steam's forced auto-update on launch, simply delete or rename the `steam.cfg` file.
 
 ***
 
